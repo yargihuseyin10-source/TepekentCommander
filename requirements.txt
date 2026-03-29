@@ -1,0 +1,9 @@
+PyQt6
+python-telegram-bot
+ollama
+opencv-python
+pyautogui
+psutil
+requests
+python-dotenv
+colorama
